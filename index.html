@@ -6,7 +6,7 @@
 <title>وائل وليد محمد | مشرف عمليات ومخزون</title>
 <meta name="description" content="وائل وليد محمد، مشرف عمليات ومخزون في قطاع الحلويات الفاخرة">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--esp:#241913;--esp2:#2f2118;--ink:#241913;--cream:#f8f2e8;--paper:#fffaf1;--sand:#efe4d0;--gold:#c8a263;--gold2:#e9d6ae;--mut:#7b6551;--line:#dccdb2;
 --sans:"Tajawal","IBM Plex Sans Arabic","Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;--serif:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif}
@@ -56,7 +56,7 @@ nav ul a:hover{color:var(--gold)}
 .stat span{color:var(--mut);font-size:15.5px}
 
 /* sections */
-section{padding:92px 0 0}
+section{padding:92px 0 110px;position:relative}
 .sh{display:flex;align-items:baseline;gap:18px;margin-bottom:36px;flex-wrap:wrap}
 .sh i{font-style:normal;font-family:Georgia,serif;color:var(--gold);font-size:15px;border:1px solid var(--gold);border-radius:30px;padding:1px 14px}
 .sh h2{font-family:var(--serif);font-size:clamp(32px,4vw,46px);line-height:1.3;color:var(--esp)}
@@ -142,6 +142,8 @@ section{padding:92px 0 0}
 .crow:hover{background:rgba(200,162,99,.16);border-color:var(--gold)}
 .crow svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
 footer{padding:46px 0;text-align:center;color:#a9957b;font-size:14px}
+footer .sig{margin-bottom:14px}.sigmark{position:absolute;bottom:24px;left:26px;width:130px;opacity:.9;pointer-events:none}
+footer .sig img{display:block;margin:0 auto;width:min(280px,58%);height:auto}
 
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
@@ -162,7 +164,7 @@ nav ul{display:none}
 .cbox{padding:30px 22px}.cbox h3{font-size:34px}
 .sum q{font-size:25px}
 }
-@media(max-width:560px){.wrap{padding:0 20px}.crts{grid-template-columns:1fr}.edu,.port{grid-template-columns:90px 1fr;padding:20px}section{padding-top:70px}.stat b{font-size:36px}}
+@media(max-width:560px){.wrap{padding:0 20px}.crts{grid-template-columns:1fr}.edu,.port{grid-template-columns:90px 1fr;padding:20px}section{padding:70px 0 90px}.sigmark{width:96px;bottom:18px;left:18px}.stat b{font-size:36px}}
 .sum.one{display:block}.sum.one p{font-size:21px;line-height:2;max-width:980px}.cols.two2{grid-template-columns:repeat(2,minmax(0,1fr))}.col .cp2{margin-top:14px;font-size:16px;line-height:1.9;color:#4a3a2d}.job .bd li b{color:var(--esp)}.port .en2{color:#cdbb99;font-size:13px}@media(max-width:700px){.cols.two2{grid-template-columns:1fr}}.sh .cap{align-self:center;flex:none}.stats .wrap{grid-template-columns:1fr 1fr 1.7fr}
 .stat.viz{text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;padding:24px 22px}
 .stat.viz h4{font-family:var(--serif);font-size:24px;line-height:1.3;color:var(--esp);margin-top:10px;font-weight:700}
@@ -224,7 +226,7 @@ nav ul{display:none}
 </div>
 <div class="ph"><div class="arch"><div><img src="data:," data-i="15" alt="وائل وليد محمد"></div></div>
 </div>
-</div></header>
+</div><img class="sigmark" src="data:," data-i="30" alt=""></header>
 
 <div class="stats"><div class="wrap">
 <div class="stat viz rv"><div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g100" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9d6ae"/><stop offset="1" stop-color="#b98a43"/></linearGradient></defs><circle cx="50" cy="50" r="42" class="trk"/><circle cx="50" cy="50" r="42" class="arc" stroke="url(#g100)" style="--off:0.0"/></svg><b>100%</b></div><h4>دقة الجرد</h4><span>مطابقة الأرصدة الفعلية مع الأنظمة الرقمية</span></div>
@@ -245,7 +247,7 @@ nav ul{display:none}
 <div class="sh"><i>01</i><h2>الملخص المهني</h2><span class="en">Professional Summary</span></div>
 <div class="sum one">
 <p class="rv">خبير في قطاع الأغذية والحلويات الفاخرة بخلفية قوية في إدارة الفروع، تدوير المخزون، والبيع بالتجزئة. أمتلك مهارة استثنائية في فنون العرض المرئي (Visual Merchandising) وتحويل صالات العرض إلى تجربة بصرية جاذبة تزيد من معدلات البيع. متخصص في تقليل الهالك وتحسين كفاءة سلاسل الإمداد بين الفروع، مع خبرة مثبتة في تدريب فرق العمل على أعلى معايير الإتيكيت والضيافة.</p>
-</div></div></section>
+</div></div><img class="sigmark" src="data:," data-i="31" alt=""></section>
 
 <section id="skills"><div class="wrap">
 <div class="sh"><i>02</i><h2>المهارات الأساسية</h2><span class="en">Core Skills</span></div>
@@ -254,7 +256,7 @@ nav ul{display:none}
 <div class="col rv"><h3>مهارات فنية</h3><span class="en">Technical</span><ul><li class="sk"><div class="skt"><span>احتراف العرض المرئي (VM)</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></li><li class="sk"><div class="skt"><span>إدارة المخزون (Inventory Management)</span><b>95%</b></div><div class="skb"><i style="--w:95%"></i></div></li><li class="sk"><div class="skt"><span>تقليل التالف (Waste Control)</span><b>90%</b></div><div class="skb"><i style="--w:90%"></i></div></li></ul></div>
 <div class="col rv"><h3>مهارات شخصية</h3><span class="en">Personal</span><ul><li class="sk"><div class="skt"><span>الانضباط التام في المواعيد والشفتات</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></li><li class="sk"><div class="skt"><span>القدرة على العمل تحت ضغط</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></li><li class="sk"><div class="skt"><span>مهارات التفاوض والإقناع</span><b>90%</b></div><div class="skb"><i style="--w:90%"></i></div></li></ul></div>
 <div class="col rv"><h3>التخطيط التنظيمي</h3><span class="en">Organizational Planning</span><p class="cp2">الاحترافية في إعداد جداول توزيع الأدوار (Duty Rosters) وخطط العمل التشغيلية لضمان تغطية كافة احتياجات الفرع (من مبيعات، مخزون، ونظافة) بأعلى جودة.</p><div class="sk skp"><div class="skt"><span>الاحترافية في إعداد جداول توزيع الأدوار (Duty Rosters)</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></div></div>
-</div></div></section>
+</div></div><img class="sigmark" src="data:," data-i="31" alt=""></section>
 
 <section id="plan"><div class="wrap">
 <div class="sh"><i>03</i><h2>الخطة التشغيلية</h2><span class="en">Operational Plan</span></div>
@@ -265,7 +267,7 @@ nav ul{display:none}
 <div class="pl rv"><b>03</b><div><h3>تدوير المخزون</h3><p>تحليل الطلب والمبيعات لتدوير المخزون بين الفروع حسب الاحتياج الفعلي.</p></div></div>
 <div class="pl rv"><b>04</b><div><h3>رقابة وهالك</h3><p>أنظمة رقابة فعالة والتحكم في تواريخ الصلاحية لتقليل الهالك.</p></div></div>
 <div class="pl rv"><b>05</b><div><h3>عرض المبيعات</h3><p>توزيع احترافي وتناسق بصري يرفع جاذبية المنتجات والمبيعات.</p></div></div>
-</div></div></section>
+</div></div><img class="sigmark" src="data:," data-i="31" alt=""></section>
 
 <section id="exp"><div class="wrap">
 <div class="sh"><i>04</i><h2>الخبرات العملية</h2><span class="en">Professional Experience</span></div>
@@ -282,13 +284,13 @@ nav ul{display:none}
 <li><b>خفض الهالك (Loss Prevention):</b> تنفيذ رقابة صارمة على تواريخ الصلاحية وحركة المخزون، مما ساهم في تقليل نسبة التالف إلى مستويات قياسية وتوفير تكاليف التشغيل.</li>
 <li><b>التشغيل اللوجستي:</b> الإشراف على عمليات الجرد الدوري والتأكد من مطابقة الأرصدة الفعلية مع الأنظمة الرقمية بنسبة دقة 100%.</li>
 <li><b>هيكلة العمل اليومي (Shift Structuring):</b> ابتكار وتطبيق جداول مهام تفصيلية يومية وأسبوعية للفريق، تضمن توزيع المسؤوليات بشكل عادل وواضح، مما أدى إلى رفع كفاءة العمل بنسبة 95% وضمان دراية كل موظف بمهامه بدقة من بداية الشفت حتى نهايته.</li></ul></div></article>
-</div></div></section>
+</div></div><img class="sigmark" src="data:," data-i="31" alt=""></section>
 
 <section id="edu"><div class="wrap">
 <div class="sh"><i>05</i><h2>المؤهل العلمي</h2><svg class="cap" viewBox="0 0 64 64" width="46" height="46" fill="none" stroke="#c8a263" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 12 3 26l29 14 29-14z" fill="rgba(200,162,99,.18)"/><path d="M15 34v12c0 4 8 8 17 8s17-4 17-8V34"/><path d="M61 26v18"/><circle cx="61" cy="47" r="2.5" fill="#c8a263"/></svg><span class="en">Education</span></div>
 <div class="two">
 <div class="edu rv"><img src="data:," data-i="2" alt="المعهد العالي للدراسات الفندقية والسياحية"><div><h3>بكالوريوس سياحة وفنادق</h3><p>المعهد العالي للدراسات الفندقية والسياحية – دمياط الجديدة<br>التخصص الرئيسي: إدارة الضيافة | التخصص الفرعي: إدارة الفنادق</p></div></div>
-</div></div></section>
+</div></div><img class="sigmark" src="data:," data-i="31" alt=""></section>
 
 <section id="certs"><div class="wrap">
 <div class="sh"><i>06</i><h2>الشهادات والدورات</h2><span class="en">Certificates &amp; Courses</span></div>
@@ -309,7 +311,7 @@ nav ul{display:none}
 <div class="crt rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9.5 13.5l1.7 1.7 3.3-3.4"/></svg></div><div class="bd"><span class="ck">دورة تدريبية · Training Course</span><h3>دورة مهارات البيع الحديثة</h3><div class="cp">دورة تدريبية · Modern Sales Skills</div></div></div>
 </div>
 <div class="lb" id="lb"><img id="lbimg" alt=""></div>
-</div></section>
+</div><img class="sigmark" src="data:," data-i="31" alt=""></section>
 
 <div class="dark">
 <div class="wrap">
@@ -329,7 +331,7 @@ nav ul{display:none}
 <a class="crow" href="tel:01154310724"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span dir="ltr">01154310724</span></a>
 <a class="crow" href="https://wa.me/966559392735"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z"/><path d="M9 9c0 3 3 6 6 6l1-2-2-1-1 .7a4 4 0 0 1-2-2l.7-1-1-2z"/></svg><span dir="ltr">WhatsApp · 0559392735</span></a>
 </div></div></div></div>
-<footer>وائل وليد محمد</footer>
+<footer><div class="sig"><img src="data:," data-i="30" alt="توقيع وائل وليد"></div></footer>
 </div>
 
 <script>
