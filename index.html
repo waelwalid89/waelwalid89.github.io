@@ -50,7 +50,7 @@ nav ul a:hover{color:var(--gold)}
 
 /* stats */
 .stats{margin-top:-40px;position:relative;z-index:2}
-.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stats .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .stat{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px 28px;box-shadow:0 18px 40px -22px rgba(36,25,19,.45)}
 .stat b{display:block;font-family:var(--serif);font-size:42px;line-height:1.2;color:var(--esp)}
 .stat span{color:var(--mut);font-size:15.5px}
@@ -160,11 +160,55 @@ nav ul{display:none}
 .sum q{font-size:25px}
 }
 @media(max-width:560px){.wrap{padding:0 20px}.crts{grid-template-columns:1fr}.edu,.port{grid-template-columns:90px 1fr;padding:20px}section{padding-top:70px}.stat b{font-size:36px}}
+.sum.one{display:block}.sum.one p{font-size:21px;line-height:2;max-width:980px}.cols.two2{grid-template-columns:repeat(2,minmax(0,1fr))}.col .cp2{margin-top:14px;font-size:16px;line-height:1.9;color:#4a3a2d}.job .bd li b{color:var(--esp)}.port .en2{color:#cdbb99;font-size:13px}@media(max-width:700px){.cols.two2{grid-template-columns:1fr}}.sh .cap{align-self:center;flex:none}.stats .wrap{grid-template-columns:1fr 1fr 1.7fr}
+.stat.viz{text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;padding:24px 22px}
+.stat.viz h4{font-family:var(--serif);font-size:24px;line-height:1.3;color:var(--esp);margin-top:10px;font-weight:700}
+.stat.viz>span{font-size:13.5px;color:var(--mut);line-height:1.6}
+.ring{position:relative;width:132px;height:132px}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9;stroke-linecap:round}.ring .trk{stroke:#eadfc9}
+.ring .arc{stroke-dasharray:263.9;stroke-dashoffset:var(--off);animation:rg 1.6s ease-out}
+@keyframes rg{from{stroke-dashoffset:263.9}}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:34px;color:var(--esp)}
+.stat.tl{align-items:stretch;text-align:right}.stat.tl h4{margin:0 0 18px}.stat.tl h4 em{font-style:normal;font-family:Georgia,serif;font-size:14px;color:var(--gold);border:1px solid var(--gold);border-radius:30px;padding:0 12px;margin-inline-start:10px;vertical-align:middle;filter:brightness(.85)}
+.axis{position:relative;padding-top:4px}.axis .row{position:relative;height:50px}
+.axis .row i{position:absolute;top:0;height:22px;border-radius:12px;background:linear-gradient(90deg,#e9d6ae,#b98a43)}
+.axis .row span{position:absolute;top:26px;font-size:13px;color:var(--esp);white-space:nowrap}
+.axis .row.pend i{background:repeating-linear-gradient(90deg,#e6d8bb 0 8px,transparent 8px 14px);opacity:.7;height:14px;top:4px}
+.yrs{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:8px;padding-top:6px}
+.yrs u{text-decoration:none;font-family:Georgia,serif;font-size:12px;color:var(--mut)}
+@media(max-width:980px){.stats .wrap{grid-template-columns:1fr 1fr}.stat.tl{grid-column:1/-1}}
+@media(max-width:560px){.stats .wrap{grid-template-columns:1fr}.stat.viz{padding:22px 16px}}
 </style>
-</head>
+<style>
+.col li.sk{list-style:none;display:block;padding:10px 0 12px;margin:0}
+.col li.sk::before,.col li.sk::after{display:none!important;content:none!important}
+.sk .skt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:.95em}
+.sk .skt b{font-family:Georgia,serif;color:#b8893f;font-size:.95em;flex:none;direction:ltr}
+.skb{height:7px;border-radius:99px;background:#eadfca;margin-top:7px;overflow:hidden}
+.skb i{display:block;height:100%;width:var(--w);border-radius:99px;background:linear-gradient(270deg,#b8893f,#e6d3a8);transform-origin:right;animation:skg 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes skg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.skp{margin-top:14px}
+.col ul{padding-inline-start:0}
+</style><style>@media(min-width:561px){.stats .wrap{grid-template-columns:1fr 1fr!important}.stat.tl{grid-column:1/-1}}</style><style>
+.axis .row{display:grid;grid-template-columns:1fr 140px;gap:14px;align-items:start;height:auto;margin-bottom:10px}
+.axis .row .trk{position:relative;height:66px}.axis .row .trk span{top:34px}
+.axis .row .chp{height:66px;overflow:hidden;box-sizing:border-box;border-radius:12px;background:#2a1d15;display:grid;place-items:center;padding:2px 4px;box-shadow:inset 0 0 0 1px rgba(200,162,99,.35)}
+.axis .row .chp img{width:auto!important;height:auto!important;max-width:100%!important;max-height:60px!important;object-fit:contain!important;object-position:center!important;aspect-ratio:auto!important;transform:none!important;padding:0!important;background:none!important;border-radius:0!important}
+.yrs{margin-right:154px}
+@media(max-width:560px){.axis .row{grid-template-columns:1fr 104px;gap:10px}.yrs{margin-right:114px}.axis .row .chp{padding:3px 5px}}
+</style><style>.axis .row.tall .trk{height:80px}.axis .row.tall{margin-bottom:6px}</style><style>@media(max-width:560px){.axis .row.tall .trk span{white-space:normal;max-width:100%;font-size:12px;line-height:1.5!important}.axis .row.tall .trk{height:92px}}</style><style>.chp img[src*="x"]{}.axis .row .chp{padding:0 10px}</style><style>.axis .row .chp{height:84px!important;padding:6px 10px!important}.axis .row .chp img{max-height:70px!important}.axis .row .trk{height:84px!important}.axis .row.tall .trk{height:92px!important}@media(max-width:560px){.axis .row.tall .trk{height:96px!important}}</style><style>
+.axis .row .trk{height:auto!important;min-height:84px}
+.axis .row .loc{margin-top:56px;display:flex;flex-direction:column;gap:4px;direction:ltr;padding-bottom:8px}
+.axis .row .loc.l{align-items:flex-start}.axis .row .loc.r{align-items:flex-end}
+.axis .row .ln{display:flex;align-items:flex-start;gap:5px;font-size:12px;line-height:1.5;color:#7a6650}
+.axis .row .ln b{font-weight:500}
+.axis .row .ln svg{width:13px;height:13px;flex:none;margin-top:3px;fill:none;stroke:#b98a43;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.axis .row.tall .loc{margin-top:66px}
+@media(max-width:560px){.axis .row .ln{font-size:11px}.axis .row .loc{margin-top:54px}.axis .row.tall .loc{margin-top:80px}}
+</style><style>.axis .row .ln b{font-family:inherit!important;font-size:12px!important;font-weight:500!important;color:inherit!important;line-height:1.5!important;display:inline!important}@media(max-width:560px){.axis .row .ln b{font-size:11px!important}}</style><style>@media(min-width:561px){.axis .row.tall .loc{margin-top:76px!important}}</style><style>.axis .row .ln.hd{padding-right:18px;margin-top:2px}.axis .row .ln.hd b{color:#5a4632!important}</style></head>
 <body>
 <nav><div class="wrap"><b>وائل وليد</b>
-<ul><li><a href="#about">نبذة</a></li><li><a href="#skills">المهارات</a></li><li><a href="#exp">الخبرات</a></li><li><a href="#edu">المؤهل</a></li><li><a href="#certs">الدورات</a></li><li><a href="#places">العلامات</a></li></ul>
+<ul><li><a href="#about">نبذة</a></li><li><a href="#skills">المهارات</a></li><li><a href="#exp">الخبرات</a></li><li><a href="#edu">المؤهل</a></li><li><a href="#certs">الدورات</a></li><li><a href="#places">أماكن عملت بها</a></li></ul>
 <a class="navbtn" href="#contact">تواصل</a></div></nav>
 
 <header class="hero"><div class="wrap">
@@ -180,24 +224,33 @@ nav ul{display:none}
 </div></header>
 
 <div class="stats"><div class="wrap">
-<div class="stat rv"><b>2016</b><span>بداية الخبرة في قطاع الحلويات الفاخرة</span></div>
-<div class="stat rv"><b>6</b><span>علامات حلويات: حرات، تاوة، البدري، النورس، الجمل (ركن النيل)، شريف الزيني</span></div>
-<div class="stat rv"><b>جيد جدًا</b><span>بكالوريوس سياحة وفنادق</span></div>
+<div class="stat viz rv"><div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g100" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9d6ae"/><stop offset="1" stop-color="#b98a43"/></linearGradient></defs><circle cx="50" cy="50" r="42" class="trk"/><circle cx="50" cy="50" r="42" class="arc" stroke="url(#g100)" style="--off:0.0"/></svg><b>100%</b></div><h4>دقة الجرد</h4><span>مطابقة الأرصدة الفعلية مع الأنظمة الرقمية</span></div>
+<div class="stat viz rv"><div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g95" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9d6ae"/><stop offset="1" stop-color="#b98a43"/></linearGradient></defs><circle cx="50" cy="50" r="42" class="trk"/><circle cx="50" cy="50" r="42" class="arc" stroke="url(#g95)" style="--off:13.2"/></svg><b>95%</b></div><h4>رفع كفاءة العمل</h4><span>بهيكلة جداول المهام اليومية والأسبوعية</span></div>
+<div class="stat viz tl rv"><h4>مسيرتي المهنية <em>منذ 2015</em></h4><div class="axis" dir="ltr">
+<div class="row"><div class="trk"><i style="left:0.00%;width:8.33%"></i><span dir="rtl" style="left:0">حلواني حرات · <bdi dir="ltr">2015–2016</bdi></span><div class="loc l"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>مدينه رأس البر</b></div></div></div><div class="chp"><img src="data:," data-i="20" alt=""></div></div>
+<div class="row"><div class="trk"><i style="left:8.33%;width:33.33%"></i><span dir="rtl" style="left:0">الجمل ركن النيل · <bdi dir="ltr">2016–2020</bdi></span><div class="loc l"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>مدينه دمياط الجديده</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>دمياط القديمه فرع ميدان الساعه</b></div></div></div><div class="chp"><img src="data:," data-i="16" alt=""></div></div>
+<div class="row tall"><div class="trk"><i style="left:41.67%;width:4.17%"></i><span dir="rtl" style="left:0;line-height:1.6">JAZ Aquamarine · <bdi dir="ltr">Team Trainer</bdi> · <bdi dir="ltr">6 شهور</bdi><br>دورة تدريبية · منتجع سياحي بمدينة الغردقة</span><div class="loc l"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>مدينه الغردقه</b></div></div></div><div class="chp"><img src="data:," data-i="19" alt=""></div></div>
+<div class="row"><div class="trk"><i style="left:41.67%;width:8.33%"></i><span dir="rtl" style="left:0">شريف الزيني · <bdi dir="ltr">2020–2021</bdi></span><div class="loc l"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>مدينه دمياط الجديده</b></div></div></div><div class="chp"><img src="data:," data-i="21" alt=""></div></div>
+<div class="row"><div class="trk"><i style="left:50.00%;width:16.67%"></i><span dir="rtl" style="right:0">الجمل ركن النيل · <bdi dir="ltr">2021–2023</bdi></span><div class="loc r"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>دمياط الجديده</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>المنصوره</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>رأس البر</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>القاهرة (برتيشنات)</b></div></div></div><div class="chp"><img src="data:," data-i="17" alt=""></div></div>
+<div class="row"><div class="trk"><i style="left:66.67%;width:8.33%"></i><span dir="rtl" style="right:0">النورس · <bdi dir="ltr">2023–2024</bdi></span><div class="loc r"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>دمياط الجديده</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>دمياط القديمه (ميدان الشهابية)</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>دمياط القديمه (المصنع، إدارة وتشغيل)</b></div></div></div><div class="chp"><img src="data:," data-i="22" alt=""></div></div>
+<div class="row pend"><div class="trk"><i style="left:0%;width:100%"></i><span dir="rtl" style="right:0">البدري · <bdi dir="ltr">—</bdi></span><div class="loc r"><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>فرع الصعيدي دمياط الجديده</b></div></div></div><div class="chp"><img src="data:," data-i="23" alt=""></div></div>
+<div class="row"><div class="trk"><i style="left:75.00%;width:25.00%"></i><span dir="rtl" style="right:0">تاوة · <bdi dir="ltr">2024–2027</bdi></span><div class="loc r"><div class="ln hd" dir="rtl"><b>المملكه العربيه السعوديه</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>الرياض (المصنع، Team Trainer)</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>المنطقه الجنوبية، مبيعات</b></div><div class="ln hd" dir="rtl"><b>أماكن العمل:</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>بيشه</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>خميس مشيط</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>ابها</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>نجران</b></div><div class="ln" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>جازان</b></div></div></div><div class="chp"><img src="data:," data-i="18" alt=""></div></div>
+<div class="yrs" style="position:relative;height:24px;display:block"><u style="position:absolute;left:0.00%;transform:translateX(-0%)">2015</u><u style="position:absolute;left:16.67%;transform:translateX(-17%)">2017</u><u style="position:absolute;left:33.33%;transform:translateX(-33%)">2019</u><u style="position:absolute;left:50.00%;transform:translateX(-50%)">2021</u><u style="position:absolute;left:66.67%;transform:translateX(-67%)">2023</u><u style="position:absolute;left:83.33%;transform:translateX(-83%)">2025</u><u style="position:absolute;left:100.00%;transform:translateX(-100%)">2027</u></div></div></div>
 </div></div>
 
 <section id="about"><div class="wrap">
-<div class="sh"><i>01</i><h2>نبذة مهنية</h2><span class="en">Professional Summary</span></div>
-<div class="sum">
-<q class="rv">الحلويات الفاخرة تحتاج مخزونًا منضبطًا وعرض مميز لجذب العملاء.</q>
-<p class="rv">مشرف عمليات متخصص في قطاع الأغذية والحلويات الفاخرة، أمتلك خبرة قوية في إدارة الفروع متعددة المواقع، وتحسين كفاءة العمليات التشغيلية، وإدارة المخزون وفق أعلى معايير الجودة. أعمل على تحقيق أفضل أداء تشغيلي من خلال تحليل البيانات، تقليل الهالك، وتعزيز تجربة العملاء. أتميز بقدرتي على تطبيق استراتيجيات العرض المرئي الاحترافية لزيادة المبيعات وتحسين صورة العلامة التجارية، مع سجل عملي مثبت في قيادة الفرق وتطوير الأداء وتحقيق النتائج.</p>
+<div class="sh"><i>01</i><h2>الملخص المهني</h2><span class="en">Professional Summary</span></div>
+<div class="sum one">
+<p class="rv">خبير في قطاع الأغذية والحلويات الفاخرة بخلفية قوية في إدارة الفروع، تدوير المخزون، والبيع بالتجزئة. أمتلك مهارة استثنائية في فنون العرض المرئي (Visual Merchandising) وتحويل صالات العرض إلى تجربة بصرية جاذبة تزيد من معدلات البيع. متخصص في تقليل الهالك وتحسين كفاءة سلاسل الإمداد بين الفروع، مع خبرة مثبتة في تدريب فرق العمل على أعلى معايير الإتيكيت والضيافة.</p>
 </div></div></section>
 
 <section id="skills"><div class="wrap">
 <div class="sh"><i>02</i><h2>المهارات الأساسية</h2><span class="en">Core Skills</span></div>
-<div class="cols">
-<div class="col rv"><h3>الإدارة والتشغيل</h3><span class="en">Operations</span><ul><li>إدارة العمليات التشغيلية وتحسين الكفاءة وتحقيق مؤشرات الأداء</li><li>التخطيط التشغيلي وتنظيم الموارد وتوزيع المهام</li><li>القيادة وإدارة الفرق وتطوير الأداء</li></ul></div>
-<div class="col rv"><h3>المخزون والتحليل</h3><span class="en">Inventory &amp; Analysis</span><ul><li>إدارة المخزون والرقابة المخزنية وتقليل الهالك والتالف</li><li>تحليل المبيعات والطلب ودعم اتخاذ القرار</li></ul></div>
-<div class="col rv"><h3>العرض والمبيعات</h3><span class="en">Merchandising</span><ul><li>تصميم وتنفيذ استراتيجيات العرض المرئي لزيادة المبيعات</li><li>تحسين تجربة العملاء وزيادة جاذبية العرض مما انعكس على نمو المبيعات</li></ul></div>
+<div class="cols two2">
+<div class="col rv"><h3>مهارات إدارية</h3><span class="en">Management</span><ul><li class="sk"><div class="skt"><span>إدارة العمليات اليومية</span><b>95%</b></div><div class="skb"><i style="--w:95%"></i></div></li><li class="sk"><div class="skt"><span>الجرد والرقابة</span><b>88%</b></div><div class="skb"><i style="--w:88%"></i></div></li><li class="sk"><div class="skt"><span>إدارة الفرق الكبيرة</span><b>90%</b></div><div class="skb"><i style="--w:90%"></i></div></li></ul></div>
+<div class="col rv"><h3>مهارات فنية</h3><span class="en">Technical</span><ul><li class="sk"><div class="skt"><span>احتراف العرض المرئي (VM)</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></li><li class="sk"><div class="skt"><span>إدارة المخزون (Inventory Management)</span><b>95%</b></div><div class="skb"><i style="--w:95%"></i></div></li><li class="sk"><div class="skt"><span>تقليل التالف (Waste Control)</span><b>90%</b></div><div class="skb"><i style="--w:90%"></i></div></li></ul></div>
+<div class="col rv"><h3>مهارات شخصية</h3><span class="en">Personal</span><ul><li class="sk"><div class="skt"><span>الانضباط التام في المواعيد والشفتات</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></li><li class="sk"><div class="skt"><span>القدرة على العمل تحت ضغط</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></li><li class="sk"><div class="skt"><span>مهارات التفاوض والإقناع</span><b>85%</b></div><div class="skb"><i style="--w:85%"></i></div></li></ul></div>
+<div class="col rv"><h3>التخطيط التنظيمي</h3><span class="en">Organizational Planning</span><p class="cp2">الاحترافية في إعداد جداول توزيع الأدوار (Duty Rosters) وخطط العمل التشغيلية لضمان تغطية كافة احتياجات الفرع (من مبيعات، مخزون، ونظافة) بأعلى جودة.</p><div class="sk skp"><div class="skt"><span>الاحترافية في إعداد جداول توزيع الأدوار (Duty Rosters)</span><b>100%</b></div><div class="skb"><i style="--w:100%"></i></div></div></div>
 </div></div></section>
 
 <section id="plan"><div class="wrap">
@@ -215,18 +268,24 @@ nav ul{display:none}
 <div class="sh"><i>04</i><h2>الخبرات العملية</h2><span class="en">Professional Experience</span></div>
 <div class="jobs">
 <article class="job rv"><div class="yr"><b>2026</b><span>–</span><b>2024</b></div><div class="bd">
-<h3>مشرف عمليات ومخزون وفروع</h3><span class="co">شركة حلويات تاوة التجارية</span>
-<ul><li>إدارة وتشغيل الفروع وفق معايير الكفاءة التشغيلية وتحقيق مؤشرات الأداء المستهدفة</li><li>تطوير وتطبيق نظام إدارة المهام اليومية لتحسين وضوح المسؤوليات وتقليل الأخطاء</li><li>الإشراف على إدارة المخزون والتحكم في حركة الأصناف بين الفروع</li><li>تحليل الطلب والمبيعات لتطبيق استراتيجيات تدوير المخزون وفق الاحتياج الفعلي</li><li>تطبيق أنظمة رقابة فعالة لتقليل الهالك والتحكم في تواريخ الصلاحية</li><li>تنفيذ عمليات الجرد الدوري ومراجعة دقة البيانات المخزنية</li><li>تحسين كفاءة سلاسل الإمداد الداخلية بين الفروع</li><li>إعداد جداول العمل وتنظيم توزيع المهام لضمان استمرارية التشغيل</li><li>رفع كفاءة الأداء التشغيلي وتحقيق انسيابية في سير العمل</li></ul></div></article>
+<h3>مشرف عمليات ومخزون وفروع</h3><span class="co">Operations &amp; Inventory Supervisor · شركه حلويات تاوة التجارية</span>
+<ul><li>تطوير نظام "جداول المهام المحددة" لكل فرد في الفريق، لضمان الوضوح التام في المسؤوليات اليومية (Daily Task Lists)، مما ساهم في تقليل الأخطاء التشغيلية وزيادة انسيابية العمل داخل الفرع.</li></ul></div></article>
 <article class="job rv"><div class="yr"><b>2021</b><span>–</span><b>2016</b></div><div class="bd">
-<h3>مدرب فريق ومسؤول عرض مرئي</h3><span class="co">شركة حلويات الجمل «ركن النيل»</span>
-<ul><li>تصميم وتنفيذ استراتيجيات العرض المرئي لزيادة جاذبية المنتجات ورفع المبيعات</li><li>تحسين أساليب عرض المنتجات باستخدام التوزيع الاحترافي والتناسق البصري</li><li>تدريب الموظفين على مهارات خدمة العملاء وإتيكيت التعامل مع العملاء</li><li>الإشراف على تجربة العميل داخل الفرع من حيث النظافة والإضاءة والتنظيم</li><li>إدارة المخزون باستخدام أساليب تضمن جودة المنتجات وتقليل الفاقد</li><li>تنفيذ خطط تقليل التالف ومتابعة حركة الأصناف بشكل دوري</li><li>إجراء عمليات الجرد وضمان دقة البيانات ومطابقتها</li><li>إعداد جداول العمل اليومية والأسبوعية وتنظيم فرق العمل</li><li>رفع كفاءة الفريق وتحسين الأداء التشغيلي بنسبة كبيرة</li></ul></div></article>
+<h3>مدرب فريق ومسؤول عرض مرئي</h3><span class="co">Team Trainer &amp; Visual Merchandiser · شركه حلويات الجمل «ركن النيل»</span>
+<ul><li><b>العرض المرئي الاحترافي:</b> ابتكار وتصميم طرق عرض جذابة للمنتجات تعتمد على التناسق اللوني والتوزيع الهرمي، مما ساهم في إبراز المنتجات الأكثر ربحية وزيادة مبيعاتها.</li>
+<li><b>التدريب والتطوير:</b> إعداد وتقديم برامج تدريبية مكثفة للموظفين الجدد حول "فن التقديم السياحي" وإتيكيت التعامل مع عملاء الفئة الفاخرة.</li>
+<li><b>إدارة تجربة العميل:</b> الإشراف على تفاصيل المعرض (الإضاءة، النظافة، الرص) لضمان تقديم تجربة تسوق راقية تليق بالعلامة التجارية.</li>
+<li><b>إدارة المخزون والتدوير:</b> إدارة حركة الأصناف في فروع متعددة بدقة عالية، وتطبيق استراتيجية "التدوير الذكي" لنقل المنتجات بين الفروع بناءً على تحليل معدلات الطلب، مما ضمن طزاجة المنتجات الدائمة.</li>
+<li><b>خفض الهالك (Loss Prevention):</b> تنفيذ رقابة صارمة على تواريخ الصلاحية وحركة المخزون، مما ساهم في تقليل نسبة التالف إلى مستويات قياسية وتوفير تكاليف التشغيل.</li>
+<li><b>التشغيل اللوجستي:</b> الإشراف على عمليات الجرد الدوري والتأكد من مطابقة الأرصدة الفعلية مع الأنظمة الرقمية بنسبة دقة 100%.</li>
+<li><b>هيكلة العمل اليومي (Shift Structuring):</b> ابتكار وتطبيق جداول مهام تفصيلية يومية وأسبوعية للفريق، تضمن توزيع المسؤوليات بشكل عادل وواضح، مما أدى إلى رفع كفاءة العمل بنسبة 95% وضمان دراية كل موظف بمهامه بدقة من بداية الشفت حتى نهايته.</li></ul></div></article>
 </div></div></section>
 
 <section id="edu"><div class="wrap">
-<div class="sh"><i>05</i><h2>المؤهل العلمي</h2><span class="en">Education</span></div>
+<div class="sh"><i>05</i><h2>المؤهل العلمي</h2><svg class="cap" viewBox="0 0 64 64" width="46" height="46" fill="none" stroke="#c8a263" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 12 3 26l29 14 29-14z" fill="rgba(200,162,99,.18)"/><path d="M15 34v12c0 4 8 8 17 8s17-4 17-8V34"/><path d="M61 26v18"/><circle cx="61" cy="47" r="2.5" fill="#c8a263"/></svg><span class="en">Education</span></div>
 <div class="two">
-<div class="edu rv"><img src="data:," data-i="2" alt="المعهد العالي للدراسات الفندقية والسياحية"><div><h3>بكالوريوس سياحة وفنادق</h3><span class="gr">التقدير: جيد جدًا</span><p>المعهد العالي للدراسات الفندقية والسياحية – دمياط الجديدة<br>التخصص الرئيسي: إدارة الضيافة | التخصص الفرعي: إدارة الفنادق</p></div></div>
-<div class="port rv"><img src="data:," data-i="3" alt="QR"><p><b>إعادة هيكلة العرض:</b> قمت بتصميم وتنفيذ نماذج عرض فنية للحلويات الشرقية والغربية، تعتمد على قواعد الفخامة العالمية، مما جعل المعرض مقصدًا للعملاء الباحثين عن التميز.<br><b>نماذج العرض المرفقة:</b> يرجى مسح QR والاطلاع على الصور المرفقة التي توضح مهاراتي في التوجيه إلى رص وتنسيق المنتجات الحساسة بدقة متناهية، والاهتمام بتفاصيل الكتلة والفراغ لخلق مظهر ملكي للمنتج.</p></div>
+<div class="edu rv"><img src="data:," data-i="2" alt="المعهد العالي للدراسات الفندقية والسياحية"><div><h3>بكالوريوس سياحة وفنادق</h3><p>المعهد العالي للدراسات الفندقية والسياحية – دمياط الجديدة<br>التخصص الرئيسي: إدارة الضيافة | التخصص الفرعي: إدارة الفنادق</p></div></div>
+<div class="port rv"><img src="data:," data-i="3" alt="QR"><p><b>إنجازات بصرية ملموسة</b> <span class="en2">(Visual Merchandising Portfolio)</span><br>(هذا القسم يوضح خبرتي في تحويل المنتجات التقليدية إلى لوحات فنية جاذبة)<br><b>إعادة هيكلة العرض:</b> قمت بتصميم وتنفيذ نماذج عرض فنية للحلويات الشرقية والغربية، تعتمد على قواعد الفخامة العالمية، مما جعل المعرض مقصدًا للعملاء الباحثين عن التميز.<br><b>نماذج العرض المرفقة:</b> (يرجى مسح QR والاطلاع على الصور المرفقة والتي توضح مهاراتي في التوجيه الي رص وتنسيق المنتجات الحساسة بدقة متناهية، والاهتمام بتفاصيل الكتلة والفراغ لخلق مظهر ملكي للمنتج).</p></div>
 </div></div></section>
 
 <section id="certs"><div class="wrap">
@@ -242,7 +301,7 @@ nav ul{display:none}
 
 <div class="dark">
 <div class="wrap">
-<div class="sh"><i>07</i><h2>العلامات التي عملت بها</h2><span class="en">Brands I Worked With</span></div>
+<div class="sh"><i>07</i><h2>أماكن عملت بها</h2><span class="en">Places I Worked At</span></div>
 <div class="lgs">
 <div class="lg rv"><img src="data:," data-i="6" alt="حرات · Herat"></div><div class="lg rv"><img src="data:," data-i="7" alt="شريف الزيني · Sherif ElZeny Group"></div><div class="lg rv"><img src="data:," data-i="8" alt="الجمل · El Gamal Rokn El Nile"></div><div class="lg rv"><img src="data:," data-i="9" alt="ركن النيل"></div>
 <div class="lg rv"><img src="data:," data-i="10" alt="النورس · Alnoras Patisserie"></div><div class="lg rv"><img src="data:," data-i="11" alt="تاوة · Tawa"></div><div class="lg rv"><img src="data:," data-i="12" alt="البدري · El Badry Sweets"></div><div class="lg rv"><img src="data:," data-i="13" alt="JAZ Aquamarine"><em>تدريب · Training</em></div>
