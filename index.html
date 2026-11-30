@@ -74,7 +74,7 @@ footer{text-align:center;padding:10px 0 40px;font-size:13px;color:var(--mut)}
 <h1>وائل وليد محمد</h1><div class="t">مشرف عمليات</div>
 <p>خبير في قطاع الأغذية والحلويات الفاخرة بخلفية قوية في إدارة الفروع، تدوير المخزون، والبيع بالتجزئة.</p>
 </div>
-<div class="ph"><img src="data:," data-i="1" alt="وائل وليد محمد"></div></div>
+<div class="ph"><img src="data:," data-i="14" alt="وائل وليد محمد"></div></div>
 <div class="stats">
 <div class="stat"><b>2016</b><span>بداية الخبرة في قطاع الحلويات الفاخرة</span></div>
 <div class="stat"><b>6</b><span>علامات حلويات: حرات، تاوة، البدري، النورس، الجمل (ركن النيل)، شريف الزيني</span></div>
@@ -140,4 +140,4 @@ document.querySelectorAll('.stat b').forEach(function(b){var t=b.textContent,n=p
 var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var s=null;(function f(ts){s=s||ts;var p=Math.min((ts-s)/1200,1);b.textContent=Math.round(n*p)+'%';if(p<1)requestAnimationFrame(f)})(performance.now())}});o.observe(b)});
 })();
 
-document.querySelectorAll('.crtf').forEach(function(f){f.addEventListener('click',function(){var lb=document.getElementById('lb');document.getElementById('lbimg').src=f.querySelector('img').src;lb.classList.add('on')})});document.getElementById('lb').addEventListener('click',function(){this.classList.remove('on')});</script><script>document.querySelectorAll("img[data-i]").forEach(function(e){fetch("b/"+e.dataset.i+".txt").then(function(r){return r.text()}).then(function(t){e.src=t})});</script></body></html>
+document.querySelectorAll('.crtf').forEach(function(f){f.addEventListener('click',function(){var lb=document.getElementById('lb');document.getElementById('lbimg').src=f.querySelector('img').src;lb.classList.add('on')})});document.getElementById('lb').addEventListener('click',function(){this.classList.remove('on')});</script><script>document.querySelectorAll("img[data-i]").forEach(function(e){fetch("b/b/"+e.dataset.i+".txt").then(function(r){return r.text()}).then(function(t){e.src=t})});</script></body></html>
